@@ -1,7 +1,7 @@
 {
   "996542568": {
     "name": "SKETCH 04.12",
-    "available": true,
+    "available": false,
     "url": "https://fixr.co/event/sketch-0412-tickets-996542568"
   },
   "293437052": {
@@ -26,12 +26,12 @@
   },
   "141000829": {
     "name": "Paradise",
-    "available": true,
+    "available": false,
     "url": "https://fixr.co/event/paradise-tickets-141000829"
   },
   "473184095": {
     "name": "LOGIC: 2026 Closing Party",
-    "available": false,
+    "available": true,
     "url": "https://fixr.co/event/logic-2026-closing-party-tickets-473184095"
   }
 }
